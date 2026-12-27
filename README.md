@@ -8,7 +8,7 @@ Da tomografia ao molde de cranioplastia, no próprio navegador. O programa lê a
 - O exame é processado na memória do navegador. Nada é enviado e nada é gravado.
 - Só usa componentes livres e gratuitos, todos incluídos neste repositório (veja [TERCEIROS.md](TERCEIROS.md)).
 
-**Manual completo:** abra `manual.html` no site ou `docs/CranioMolde_manual.pdf`. Ele vai do salvamento do exame no programa da GE até a conferência do molde impresso.
+**Manual completo:** abra `manual.html` no site ou `docs/CranioMolde_manual.pdf`. Ele vai do salvamento do exame de imagem, em qualquer programa que exporte DICOM, até a conferência do molde impresso.
 
 Para testar no seu computador: `python3 -m http.server 8000` nesta pasta e abra `http://localhost:8000`. Abrir o `index.html` direto do disco não funciona, porque o navegador bloqueia módulos e WebAssembly nesse caso.
 
@@ -45,7 +45,7 @@ index.html, css/, js/app.js, js/ui/   interface
 js/core/                              cálculo (sem dependência de página; roda também no Node)
 js/workers/                           processamento fora da tela principal
 vendor/                               bibliotecas livres e licenças
-manual.html, docs/        manual para os residentes, na página e em PDF
+manual.html, docs/        manual para neurocirurgiões, na página e em PDF; logotipos
 tests/                                testes automatizados
 tools/                                gerador das definições do fatiador
 ```
@@ -61,6 +61,27 @@ Com Node 22 ou mais novo: `npm test`. Não é preciso instalar nada. O GitHub ex
 - Não há cookies, armazenamento local, análise de uso nem fontes externas.
 - O arquivo de progresso (`.craniomolde`) contém as imagens do crânio, sem o nome do paciente. Imagem de crânio também é dado de saúde.
 - Os arquivos exportados e os registros usam um código, nunca o nome.
+
+## Créditos
+
+<p><img src="docs/marcas/unioeste.png" height="70" alt="Unioeste, Universidade Estadual do Oeste do Paraná">&nbsp;&nbsp;&nbsp;&nbsp;<img src="docs/marcas/parana.png" height="100" alt="Paraná, Governo do Estado"></p>
+
+O CranioMolde nasceu de um Trabalho de Conclusão de Curso de Medicina e de um projeto de Iniciação Científica (Edital PIC-PIBIC nº 010/2025-PRPPG) da Universidade Estadual do Oeste do Paraná (Unioeste), instituição pública do Estado do Paraná. O estudo foi feito no Hospital Universitário do Oeste do Paraná (HUOP), em Cascavel.
+
+| Nome | Função |
+|---|---|
+| Filipi da Silva Araujo | Autor do TCC, da iniciação científica e do CranioMolde; primeiro autor do artigo. Acadêmico de Medicina durante o estudo, hoje médico |
+| Marcius Benigno Marques dos Santos | Orientador do TCC e da iniciação científica; coautor do artigo. Médico neurocirurgião e docente da Unioeste |
+| Paulo Ricardo Correa Schmidt | Coautor do artigo. Médico neurocirurgião |
+| Gabriela Cavalieri de Oliveira | Coautora do artigo. Médica residente em Neurocirurgia |
+| Laura Maria Milharezi de Souza | Coautora do artigo. Acadêmica de Medicina |
+| Edson Kichie Mario Noguchi | Coautor do artigo. Acadêmico de Medicina |
+| Manuela Yphyn Faria Sung | Coautora do artigo. Acadêmica de Medicina |
+| Maria Helena Adriano | Coautora do artigo. Acadêmica de Medicina |
+
+Artigo: ARAUJO, F. S. *et al.* Cranioplastia com prótese confeccionada por molde impresso em 3D em paciente vítima de trauma cranioencefálico grave. *Varia Scientia – Ciências da Saúde*, v. 11, n. 1, 2025. DOI: [10.48075/vscs.v11i1.36386](https://doi.org/10.48075/vscs.v11i1.36386).
+
+Os logotipos pertencem à Unioeste e ao Governo do Estado do Paraná e não estão cobertos pela licença do código.
 
 ## Licença
 

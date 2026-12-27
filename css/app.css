@@ -95,6 +95,11 @@ button.elo { border: 0; background: none; padding: .1rem .15rem; color: var(--az
 .painel section { border-top: 1px solid var(--linha); padding-top: .85rem; display: grid; gap: .6rem; }
 .painel section h3 { margin: 0; }
 .painel > .elo { align-self: flex-start; }
+.marcas { display: flex; align-items: center; gap: 1.6rem; } .marcas img { height: 3.4rem; width: auto; display: block; } .marcas .pr { height: 5rem; }
+.realiza .elo { justify-self: start; }
+.creditos { display: grid; grid-template-columns: minmax(12rem, 17rem) 1fr; gap: .55rem 1.4rem; } .creditos dt { font-weight: 650; } .creditos dd { margin: 0; }
+.folha .marcas { margin-bottom: .4rem; } .folha .marcas img { height: 4.2rem; } .folha .marcas .pr { height: 6.2rem; }
+@media (max-width: 40rem) { .creditos { grid-template-columns: 1fr; gap: .1rem; } .creditos dd { margin-bottom: .7rem; } }
 .painel .intro { color: #1b2a49; }
 .painel small, .nota { font-size: .92rem; color: #2a3a5c; }
 .pe { position: sticky; bottom: 0; background: var(--branco); margin: auto -1.2rem 0; padding: .8rem 1.2rem; border-top: 1.5px solid var(--azul); display: flex; gap: .6rem; flex-wrap: wrap; }
