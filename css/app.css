@@ -32,7 +32,8 @@ button.elo { border: 0; background: none; padding: .1rem .15rem; color: var(--az
 .acoes { margin-left: auto; display: flex; gap: .5rem; position: relative; }
 .acoes > button { padding: .35rem .75rem; }
 .menu { position: absolute; right: 0; top: calc(100% + .4rem); z-index: 30; background: var(--branco); border: 1.5px solid var(--azul); border-radius: var(--raio); min-width: 15rem; padding: .3rem; }
-.menu button { width: 100%; text-align: left; border: 0; font-weight: 500; }
+.menu button, .menu a { width: 100%; text-align: left; border: 0; font-weight: 500; }
+.menu a { display: block; padding: .5rem .85rem; color: var(--azul-esc); text-decoration: none; border-radius: var(--raio); } .menu a:hover { background: var(--azul-cl); }
 
 /* Régua das etapas: cada etapa é uma marca de centímetro */
 .regua { --mm: calc(100% / 70); position: relative; background: linear-gradient(var(--branco), var(--branco)); border-bottom: 2px solid var(--azul); }
@@ -83,7 +84,7 @@ button.elo { border: 0; background: none; padding: .1rem .15rem; color: var(--az
 .abertura button:not(.cheio) { background: none; color: var(--branco); border-color: var(--azul-med); }
 .abertura button:not(.cheio):hover:not(:disabled) { background: var(--azul-esc); }
 .abertura button:disabled { color: #8ea4d3; border-color: #3a558f; } .abertura .cheio:disabled { background: #1b2c55; }
-.abertura .elo { color: #a9c4ff !important; border: 0; }
+.abertura .elo { color: #a9c4ff !important; border: 0; } .abertura a.elo { margin-left: 1.4rem; font-weight: 500; text-underline-offset: .18em; }
 .aceite { display: flex; gap: .6rem; align-items: start; font-size: 1.05rem; }
 .aceite input { width: 1.3rem; height: 1.3rem; margin: .1rem 0 0; accent-color: var(--azul); }
 

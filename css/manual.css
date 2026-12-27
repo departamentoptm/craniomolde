@@ -1,0 +1,49 @@
+@font-face { font-family: "Atkinson Next"; src: url("../vendor/fonts/atkinson-next.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+/* Manual do CranioMolde: azul, branco e preto, com laranja só nos números que ligam texto e figura. */
+:root { --azul: #0b4fd8; --esc: #07328c; --cl: #e6eefc; --linha: #b9ccf2; --num: #c2410c; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+body { margin: 0; font: 400 1.0625rem/1.6 "Atkinson Next", "Segoe UI", system-ui, sans-serif; color: #000; background: #fff; }
+a { color: var(--azul); text-underline-offset: .15em; }
+:focus-visible { outline: 3px solid #5b8def; outline-offset: 2px; }
+h1, h2, h3, h4 { line-height: 1.2; text-wrap: balance; }
+h2 { font-size: 1.95rem; font-weight: 750; letter-spacing: -.015em; margin: 4.5rem 0 1.2rem; padding-top: 1.5rem; background: repeating-linear-gradient(90deg, var(--azul) 0 1.5px, transparent 1.5px 12px) 0 0 / 100% 8px no-repeat, repeating-linear-gradient(90deg, var(--azul) 0 2px, transparent 2px 120px) 0 0 / 100% 18px no-repeat; }
+h3 { font-size: 1.32rem; font-weight: 700; color: var(--esc); margin: 2.6rem 0 .7rem; }
+h4 { font-size: 1.08rem; margin: 1.5rem 0 .4rem; color: var(--esc); }
+p { margin: 0 0 .9rem; }
+ul, ol { margin: 0 0 1.1rem; padding-left: 1.45rem; } li { margin: 0 0 .45rem; padding-left: .2rem; } li::marker { color: var(--azul); font-weight: 700; }
+ol.ref { list-style: none; padding: 0; counter-reset: n; } ol.ref li { counter-increment: n; position: relative; padding-left: 2.5rem; min-height: 1.75rem; margin-bottom: .6rem; }
+ol.ref li::before { content: counter(n); position: absolute; left: 0; top: .02em; width: 1.65rem; height: 1.65rem; border-radius: 50%; background: var(--num); color: #fff; font-weight: 700; font-size: .95rem; line-height: 1.65rem; text-align: center; }
+figure { margin: 1.4rem 0 1.3rem; } figure img { display: block; width: 100%; height: auto; border: 1px solid var(--linha); } figure.dupla img, figure.larga img { border: 0; }
+figcaption, .tit { font-size: .98rem; margin: 0 0 .5rem; line-height: 1.4; } .fonte { font-size: .88rem; color: #3b4a68; margin: .4rem 0 0; }
+.tab { margin: 1.4rem 0 1.5rem; overflow-x: auto; } table { border-collapse: collapse; width: 100%; font-size: .98rem; line-height: 1.42; } th { text-align: left; background: var(--esc); color: #fff; font-weight: 650; padding: .5rem .7rem; vertical-align: bottom; } td { padding: .5rem .7rem; border-bottom: 1px solid var(--linha); vertical-align: top; } td:first-child { font-weight: 600; }
+.num td + td, .num th + th { text-align: right; font-variant-numeric: tabular-nums; } .anotar td + td { border-left: 1px solid var(--linha); } .anotar td:last-child { min-width: 11rem; } .anotar td { height: 2.3rem; }
+.prob th:nth-child(1) { width: 31%; } .prob th:nth-child(2) { width: 25%; }
+.avance { background: var(--cl); padding: .95rem 1.2rem .55rem; margin: 1.2rem 0 1.6rem; } .avance p { margin-bottom: .3rem; } .avance ul { list-style: none; padding: 0; margin: 0; } .avance li { padding-left: 1.8rem; position: relative; } .avance li::before { content: ""; position: absolute; left: 0; top: .24em; width: 1.02rem; height: 1.02rem; border: 1.5px solid var(--azul); background: #fff; }
+.aviso { border: 2px solid var(--azul); padding: .85rem 1.15rem; margin: 1.3rem 0 1.5rem; } .aviso p { margin: 0; } .aviso ul { margin: .4rem 0 0; }
+.refs p { overflow-wrap: anywhere; }
+.capa { background: var(--esc); color: #fff; } .capa .in { max-width: 74rem; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2.5rem; padding: 0 2rem; align-items: center; }
+.capa h1 { font-size: clamp(2.2rem, 5vw, 3.7rem); font-weight: 750; letter-spacing: -.025em; line-height: 1.06; margin: 0 0 1rem; } .capa .sub { font-size: 1.25rem; line-height: 1.4; margin-bottom: 1.4rem; } .capa .meta { font-size: 1rem; line-height: 1.5; margin: 0; } .capa .txt { padding: 3rem 0; } .capa img { width: 100%; display: block; max-height: 30rem; object-fit: cover; }
+.capa .acoes { display: flex; flex-wrap: wrap; gap: .7rem; margin: 0 0 1.6rem; } .capa .acoes a { background: #fff; color: var(--esc); font-weight: 650; padding: .55rem 1rem; border-radius: 3px; text-decoration: none; border: 1.5px solid #fff; } .capa .acoes a + a { background: transparent; color: #fff; } .capa .acoes a:hover { text-decoration: underline; }
+.pagina { max-width: 74rem; margin: 0 auto; padding: 0 2rem 5rem; display: grid; grid-template-columns: 17rem minmax(0, 47rem); gap: 3.5rem; align-items: start; }
+.sumario { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; padding: 2rem 0; font-size: .95rem; line-height: 1.35; } .sumario h2 { all: unset; display: block; font-weight: 700; margin-bottom: .7rem; } .sumario ol { list-style: none; padding: 0; margin: 0; } .sumario li { margin: 0; padding: 0; } .sumario a { display: flex; gap: .4rem; padding: .22rem 0; color: #000; text-decoration: none; } .sumario a:hover { color: var(--azul); text-decoration: underline; } .sumario .n1 { font-weight: 650; margin-top: .5rem; } .sumario .n2 { padding-left: .9rem; } .sumario .pg { display: none; }
+main > section:first-child h2, main > h2:first-child { margin-top: 2rem; }
+@media screen and (max-width: 58rem) { .pagina { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 1.1rem 4rem; } .sumario { position: static; max-height: none; border-bottom: 1px solid var(--linha); } .capa .in { grid-template-columns: minmax(0, 1fr); padding: 0 1.1rem; gap: 0; } .capa .txt { padding: 2rem 0 1.4rem; } .capa img { max-height: 16rem; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Impressão em A4 */
+@page { size: A4; margin: 20mm 20mm 19mm; @bottom-left { content: "Manual do CranioMolde. Projeto experimental"; font: 400 8.5pt "Atkinson Next", sans-serif; color: #3b4a68; } @bottom-right { content: counter(page); font: 650 9.5pt "Atkinson Next", sans-serif; color: #07328c; } }
+@page capa { margin: 0; @bottom-left { content: ""; } @bottom-right { content: ""; } }
+@media print {
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-size: 11pt; line-height: 1.47; } a { color: inherit; text-decoration-color: var(--azul); }
+  .capa { page: capa; height: 297mm; break-after: page; } .capa .in { display: flex; flex-direction: column; gap: 0; padding: 0; height: 100%; align-items: stretch; } .capa img { max-height: none; height: 142mm; object-fit: cover; order: -1; } .capa .txt { padding: 17mm 20mm 0; flex: 1; display: flex; flex-direction: column; } .capa h1 { font-size: 36pt; } .capa .sub { font-size: 15.5pt; } .capa .acoes { display: none; } .capa .meta { margin-top: auto; padding-bottom: 20mm; font-size: 11pt; }
+  .pagina { display: block; max-width: none; padding: 0; } .sumario { position: static; max-height: none; overflow: visible; padding: 0; font-size: 11pt; break-after: page; } .sumario h2 { font-size: 21pt; margin: 0 0 5mm; } .sumario a { padding: .55mm 0; align-items: baseline; } .sumario .n1 { margin-top: 1.7mm; } .sumario .n2 { padding-left: 6mm; } .sumario .pg { display: block; margin-left: auto; font-weight: 600; font-variant-numeric: tabular-nums; }
+  h2 { font-size: 21pt; margin: 0 0 5mm; padding-top: 7mm; break-before: page; } h3 { font-size: 14pt; margin: 7mm 0 2.5mm; } h4 { font-size: 12pt; margin: 4mm 0 1.5mm; }
+  #ge, #impressao, #referencias { break-before: auto; margin-top: 13mm; } main > p:has(+ figure), main > p:has(+ .avance), main > p:has(+ .inteira) { break-after: avoid; } #fund-validacao + p { break-after: auto !important; } #fig3 img { max-height: 84mm; } .inteira { break-inside: avoid; }
+  h2, h3, h4, figcaption, .tit { break-after: avoid; } figure, tr, li, .avance, .aviso { break-inside: avoid; } .fonte { break-before: avoid; }
+  figure { margin: 3.5mm 0; } figure.dupla img { width: 125mm; } figure img { max-height: 103mm; width: auto; max-width: 100%; } figure.larga img { width: 100%; } figcaption, .tit { font-size: 10.5pt; } .fonte { font-size: 9.5pt; } table { font-size: 10.5pt; } .tab { overflow: visible; } th { padding: 1.6mm 2.4mm; } td { padding: 1.35mm 2.4mm; } .anotar td { height: 7.6mm; } p { margin-bottom: 2.6mm; orphans: 3; widows: 3; } li { margin-bottom: 1.2mm; }
+  .refs p { font-size: 10.5pt; margin-bottom: 3.2mm; }
+  main > section:first-child h2 { margin-top: 0; }
+  .resumo { font-size: 10.6pt; line-height: 1.4; } .resumo > p { margin-bottom: 1.5mm; } .resumo h2 { margin-bottom: 2.5mm; } .resumo h4 { margin: 2.6mm 0 1mm; } .resumo ol { margin-bottom: 1.5mm; padding-left: 8mm; } .resumo li { margin-bottom: .7mm; } .resumo .aviso { margin: 3mm 0; padding: 2.4mm 4mm 1mm; }
+}

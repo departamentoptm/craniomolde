@@ -8,6 +8,8 @@ Da tomografia ao molde de cranioplastia, no próprio navegador. O programa lê a
 - O exame é processado na memória do navegador. Nada é enviado e nada é gravado.
 - Só usa componentes livres e gratuitos, todos incluídos neste repositório (veja [TERCEIROS.md](TERCEIROS.md)).
 
+**Manual completo:** abra `manual.html` no site ou `docs/CranioMolde_manual.pdf`. Ele vai do salvamento do exame no programa da GE até a conferência do molde impresso.
+
 Para testar no seu computador: `python3 -m http.server 8000` nesta pasta e abra `http://localhost:8000`. Abrir o `index.html` direto do disco não funciona, porque o navegador bloqueia módulos e WebAssembly nesse caso.
 
 ## Requisitos do computador
@@ -43,6 +45,7 @@ index.html, css/, js/app.js, js/ui/   interface
 js/core/                              cálculo (sem dependência de página; roda também no Node)
 js/workers/                           processamento fora da tela principal
 vendor/                               bibliotecas livres e licenças
+manual.html, docs/        manual para os residentes, na página e em PDF
 tests/                                testes automatizados
 tools/                                gerador das definições do fatiador
 ```

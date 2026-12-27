@@ -29,6 +29,7 @@ Um exame (295 cortes, 0,449 × 0,449 × 0,625 mm, JPEG 2000 sem perda), com uma 
 | Conferência | Resultado |
 |---|---|
 | Volume decodificado × SimpleITK/GDCM | Idêntico em todos os 77 milhões de voxels |
+| Mesmo exame, regravado com os nomes que a janela de salvar da GE usa | 903 arquivos soltos, sem DICOMDIR: séries reconhecidas e mesma conferência geométrica. Falta repetir com um exame salvo no hospital |
 | SpacingBetweenSlices do exame | Declarava 3,75 mm; o passo real é 0,625 mm. O programa usou o real e avisou |
 | Prótese automática × segmentação de referência | Média 1,42 mm; Hausdorff 95% 2,97 mm; máxima 4,96 mm |
 | Volume da prótese | 72,3 cm³ (referência: 79,9 cm³) |
