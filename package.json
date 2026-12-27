@@ -1,0 +1,9 @@
+{
+  "name": "craniomolde",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "description": "Da tomografia ao molde de cranioplastia, no próprio navegador. Projeto experimental.",
+  "scripts": { "test": "node --test", "servir": "python3 -m http.server 8000" }
+}

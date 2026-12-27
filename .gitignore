@@ -1,0 +1,15 @@
+node_modules/
+# Nunca publique exames nem arquivos de pacientes
+*.dcm
+*.ima
+DICOMDIR
+*.nrrd
+*.blend
+*.blend1
+*.stl
+*.3mf
+*.gcode
+*.mrk.json
+*.vtk
+*.craniomolde
+*.zip

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; worker-src 'self' blob:; manifest-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Da tomografia ao molde de cranioplastia, no próprio navegador. Projeto experimental de apoio ao cirurgião.">
+<title>CranioMolde</title>
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+<link rel="preload" href="vendor/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+<header class="topo">
+  <h1 class="marca">CranioMolde</h1>
+  <p class="paciente" id="paciente" hidden><span id="pacNome"></span> <button type="button" class="elo" id="pacBt">Ocultar nome</button></p>
+  <nav class="acoes" aria-label="Ações gerais">
+    <button type="button" id="btGuia">Guia</button>
+    <button type="button" id="btSalvar" disabled>Salvar progresso</button>
+    <button type="button" id="btMenu" aria-haspopup="menu" aria-expanded="false">Menu</button>
+    <ul class="menu" id="menu" role="menu" hidden>
+      <li role="none"><button role="menuitem" data-abrir="validacao">Validar medidas</button></li>
+      <li role="none"><button role="menuitem" data-abrir="registros">Registros</button></li>
+      <li role="none"><button role="menuitem" data-abrir="computador">Este computador</button></li>
+      <li role="none"><button role="menuitem" data-abrir="termos">Termos de uso</button></li>
+      <li role="none"><button role="menuitem" data-abrir="encerrar">Encerrar e apagar dados</button></li>
+    </ul>
+  </nav>
+</header>
+<nav class="regua" aria-label="Etapas"><ol id="etapas"></ol></nav>
+<main class="area" id="area">
+  <section class="visores" id="visores" aria-label="Visualização">
+    <div class="visor v3d" id="v3d">
+      <canvas id="tela3d" tabindex="0" aria-label="Crânio em 3D. Arraste para girar, use a roda para aproximar."></canvas>
+      <span class="ori o-e"></span><span class="ori o-d"></span><span class="ori o-c"></span><span class="ori o-b"></span>
+      <div class="legenda" id="legenda" hidden></div>
+      <div class="vistas" id="vistas" hidden></div>
+      <p class="dica" id="dica" hidden></p>
+    </div>
+    <div class="cortes" id="cortes"></div>
+    <div class="abertura" id="abertura"></div>
+  </section>
+  <aside class="painel" id="painel" aria-live="polite"></aside>
+</main>
+<footer class="rodape">
+  <p><strong>Projeto experimental.</strong> Ferramenta de apoio ao cirurgião: não substitui a avaliação do profissional habilitado.</p>
+  <p class="escala" id="escala"></p>
+</footer>
+<div class="ocupado" id="ocupado" role="status" hidden><div><p id="ocTexto"></p><progress id="ocBarra" max="1" value="0"></progress></div></div>
+<dialog id="folha" class="folha"><header><h2 id="folhaTit"></h2><button type="button" class="elo" id="folhaX">Fechar</button></header><div id="folhaCorpo"></div></dialog>
+<noscript><p>O CranioMolde precisa de JavaScript para processar o exame neste computador.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
