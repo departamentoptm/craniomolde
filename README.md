@@ -66,14 +66,14 @@ Com Node 22 ou mais novo: `npm test`. Não é preciso instalar nada. O GitHub ex
 
 <p><img src="docs/marcas/unioeste.png" height="70" alt="Unioeste, Universidade Estadual do Oeste do Paraná">&nbsp;&nbsp;&nbsp;&nbsp;<img src="docs/marcas/parana.png" height="100" alt="Paraná, Governo do Estado"></p>
 
-O CranioMolde nasceu de um Trabalho de Conclusão de Curso de Medicina e de um projeto de Iniciação Científica (Edital PIC-PIBIC nº 010/2025-PRPPG) da Universidade Estadual do Oeste do Paraná (Unioeste), instituição pública do Estado do Paraná. O estudo foi feito no Hospital Universitário do Oeste do Paraná (HUOP), em Cascavel.
+O CranioMolde nasceu de um Trabalho de Conclusão do Curso de Medicina Prof. Dr. Orival Alves e de um projeto de Iniciação Científica (Edital PIC-PIBIC nº 010/2025-PRPPG) da Universidade Estadual do Oeste do Paraná (Unioeste), instituição pública do Estado do Paraná. O estudo foi feito no Hospital Universitário do Oeste do Paraná (HUOP), em Cascavel.
 
 | Nome | Função |
 |---|---|
 | Filipi da Silva Araujo | Autor do TCC, da iniciação científica e do CranioMolde; primeiro autor do artigo. Acadêmico de Medicina durante o estudo, hoje médico |
 | Marcius Benigno Marques dos Santos | Orientador do TCC e da iniciação científica; coautor do artigo. Médico neurocirurgião e docente da Unioeste |
 | Paulo Ricardo Correa Schmidt | Coautor do artigo. Médico neurocirurgião |
-| Gabriela Cavalieri de Oliveira | Coautora do artigo. Médica residente em Neurocirurgia |
+| Gabriela Cavalieri de Oliveira | Coautora do artigo. Médica Neurocirurgiã |
 | Laura Maria Milharezi de Souza | Coautora do artigo. Acadêmica de Medicina |
 | Edson Kichie Mario Noguchi | Coautor do artigo. Acadêmico de Medicina |
 | Manuela Yphyn Faria Sung | Coautora do artigo. Acadêmica de Medicina |

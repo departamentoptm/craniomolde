@@ -29,9 +29,9 @@ export const VERSAO_TERMOS = 'Versão 1.0, de 27/12/2026';
 
 /** Créditos do projeto. Os mesmos dados estão na seção 7 do manual. */
 export const CREDITOS = {
-  origem: 'O CranioMolde nasceu de um Trabalho de Conclusão de Curso de Medicina e de um projeto de Iniciação Científica da Universidade Estadual do Oeste do Paraná (Unioeste), instituição pública do Estado do Paraná. O estudo foi feito no Hospital Universitário do Oeste do Paraná (HUOP), em Cascavel.',
+  origem: 'O CranioMolde nasceu de um Trabalho de Conclusão do Curso de Medicina Prof. Dr. Orival Alves e de um projeto de Iniciação Científica da Universidade Estadual do Oeste do Paraná (Unioeste), instituição pública do Estado do Paraná. O estudo foi feito no Hospital Universitário do Oeste do Paraná (HUOP), em Cascavel.',
   trabalhos: [
-    ['Trabalho de Conclusão de Curso', 'Confecção de moldes de baixo custo, em impressora 3D, para fins de reconstrução craniana com prótese de polimetilmetacrilato. Curso de Medicina, Unioeste, Cascavel, 2026.'],
+    ['Trabalho de Conclusão de Curso', 'Confecção de moldes de baixo custo, em impressora 3D, para fins de reconstrução craniana com prótese de polimetilmetacrilato. Curso de Medicina Prof. Dr. Orival Alves, Unioeste, Cascavel, 2026.'],
     ['Iniciação Científica', 'Confecção de moldes de baixo custo, em impressora 3D, para fins de reconstrução craniana com prótese de polimetilmetacrilato (PMMA). Programa de Iniciação Científica da Unioeste, Edital PIC-PIBIC nº 010/2025-PRPPG, 2025 a 2026.'],
     ['Artigo', 'Cranioplastia com prótese confeccionada por molde impresso em 3D em paciente vítima de trauma cranioencefálico grave. Varia Scientia – Ciências da Saúde, v. 11, n. 1, 2025. DOI 10.48075/vscs.v11i1.36386.']
   ],
@@ -39,7 +39,7 @@ export const CREDITOS = {
     ['Filipi da Silva Araujo', 'Autor do TCC, da iniciação científica e do CranioMolde; primeiro autor do artigo. Acadêmico de Medicina durante o estudo, hoje médico'],
     ['Marcius Benigno Marques dos Santos', 'Orientador do TCC e da iniciação científica; coautor do artigo. Médico neurocirurgião e docente da Unioeste'],
     ['Paulo Ricardo Correa Schmidt', 'Coautor do artigo. Médico neurocirurgião'],
-    ['Gabriela Cavalieri de Oliveira', 'Coautora do artigo. Médica residente em Neurocirurgia'],
+    ['Gabriela Cavalieri de Oliveira', 'Coautora do artigo. Médica Neurocirurgiã'],
     ['Laura Maria Milharezi de Souza', 'Coautora do artigo. Acadêmica de Medicina'],
     ['Edson Kichie Mario Noguchi', 'Coautor do artigo. Acadêmico de Medicina'],
     ['Manuela Yphyn Faria Sung', 'Coautora do artigo. Acadêmica de Medicina'],
