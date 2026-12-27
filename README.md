@@ -8,22 +8,6 @@ Da tomografia ao molde de cranioplastia, no próprio navegador. O programa lê a
 - O exame é processado na memória do navegador. Nada é enviado e nada é gravado.
 - Só usa componentes livres e gratuitos, todos incluídos neste repositório (veja [TERCEIROS.md](TERCEIROS.md)).
 
-## Publicar no GitHub Pages
-
-1. Crie um repositório público no GitHub e envie todo o conteúdo desta pasta para a raiz (inclusive o arquivo oculto `.nojekyll`).
-2. No repositório, abra **Settings → Pages**. Em **Source**, escolha **Deploy from a branch**; em **Branch**, escolha `main` e `/ (root)`. Salve.
-3. Em alguns minutos o endereço aparece nessa mesma página (`https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`).
-
-Pelo terminal, dentro desta pasta:
-
-```bash
-git init -b main && git add . && git commit -m "CranioMolde 1.0.0"
-git remote add origin https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
-git push -u origin main
-```
-
-**Nunca envie exames ou arquivos de pacientes para o repositório.** O `.gitignore` já bloqueia as extensões mais comuns (DICOM, STL, NRRD, BLEND, G-code), mas confira antes de cada envio.
-
 Para testar no seu computador: `python3 -m http.server 8000` nesta pasta e abra `http://localhost:8000`. Abrir o `index.html` direto do disco não funciona, porque o navegador bloqueia módulos e WebAssembly nesse caso.
 
 ## Requisitos do computador
